@@ -5,12 +5,12 @@ import s from '../components/ui/PageContent.module.css';
 export const metadata = { title: 'Jobs' };
 
 const JOB_CATEGORIES = [
-    { icon: '💻', title: 'Technology', count: '2,400+', desc: 'Software, IT support, networks, data science and more.' },
-    { icon: '📈', title: 'Business & Finance', count: '1,800+', desc: 'Accounting, banking, consulting, and management roles.' },
-    { icon: '🏥', title: 'Healthcare', count: '1,200+', desc: 'Nursing, pharmacy, lab technicians, and medical positions.' },
-    { icon: '🎨', title: 'Creative & Design', count: '900+', desc: 'Graphic design, video editing, writing, and media.' },
-    { icon: '🔧', title: 'Engineering', count: '1,500+', desc: 'Civil, mechanical, electrical, and construction jobs.' },
-    { icon: '📚', title: 'Education', count: '800+', desc: 'Teaching, tutoring, and academic positions across Cameroon.' },
+    { icon: '💻', title: 'Technology', count: '120+', desc: 'Software, IT support, networks, data science and more.' },
+    { icon: '📈', title: 'Business & Finance', count: '95+', desc: 'Accounting, banking, consulting, and management roles.' },
+    { icon: '🏥', title: 'Healthcare', count: '60+', desc: 'Nursing, pharmacy, lab technicians, and medical positions.' },
+    { icon: '🎨', title: 'Creative & Design', count: '45+', desc: 'Graphic design, video editing, writing, and media.' },
+    { icon: '🔧', title: 'Engineering', count: '75+', desc: 'Civil, mechanical, electrical, and construction jobs.' },
+    { icon: '📚', title: 'Education', count: '55+', desc: 'Teaching, tutoring, and academic positions across Cameroon.' },
 ];
 
 const JOB_FEATURES = [
@@ -27,7 +27,7 @@ export default function JobsPage() {
                 badge="💼 Jobs"
                 title="Find Your Dream Job"
                 highlight="in Cameroon"
-                subtitle="Browse thousands of opportunities from top employers in Douala, Yaoundé, Bamenda, and cities across Cameroon."
+                subtitle="Browse opportunities from employers in Tiko, Douala, Yaoundé, Bamenda, and cities across Cameroon."
             />
             <section className={s.pageBody}>
                 <div className={s.pageInner}>
@@ -64,7 +64,7 @@ export default function JobsPage() {
 
                     <div className={`${s.pageCta} reveal`}>
                         <h3 className={s.pageCtaTitle}>Start Your Job Search Today</h3>
-                        <p className={s.pageCtaDesc}>Thousands of employers are waiting for someone like you.</p>
+                        <p className={s.pageCtaDesc}>Employers across Cameroon are waiting for someone like you.</p>
                         <Link href="/download" className={s.pageCtaBtn}>Get the App →</Link>
                     </div>
                 </div>

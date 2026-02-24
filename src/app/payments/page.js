@@ -5,8 +5,28 @@ import s from '../components/ui/PageContent.module.css';
 export const metadata = { title: 'Payments' };
 
 const PAYMENT_METHODS = [
-    { icon: '📱', title: 'MTN Mobile Money', desc: 'Send and receive payments instantly using MTN MoMo — Cameroon\'s most popular mobile wallet.', color: '#FBBF24' },
-    { icon: '🍊', title: 'Orange Money', desc: 'Full support for Orange Money payments, transfers, and merchant payouts across Cameroon.', color: '#F97316' },
+    {
+        title: 'MTN Mobile Money',
+        desc: 'Send and receive payments instantly using MTN MoMo — Cameroon\'s most popular mobile wallet.',
+        color: '#FBBF24',
+        svg: (
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <rect width="48" height="48" rx="12" fill="#FBBF24" />
+                <text x="50%" y="54%" dominantBaseline="middle" textAnchor="middle" fill="#000" fontWeight="900" fontSize="14" fontFamily="Inter, sans-serif">MTN</text>
+            </svg>
+        ),
+    },
+    {
+        title: 'Orange Money',
+        desc: 'Full support for Orange Money payments, transfers, and merchant payouts across Cameroon.',
+        color: '#F97316',
+        svg: (
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <rect width="48" height="48" rx="12" fill="#F97316" />
+                <text x="50%" y="54%" dominantBaseline="middle" textAnchor="middle" fill="#FFF" fontWeight="800" fontSize="10" fontFamily="Inter, sans-serif">Orange</text>
+            </svg>
+        ),
+    },
 ];
 
 const BENEFITS = [
@@ -32,7 +52,7 @@ export default function PaymentsPage() {
                     <div className={`${s.grid} ${s.grid2}`}>
                         {PAYMENT_METHODS.map((p, i) => (
                             <div key={i} className={`${s.card} reveal`} style={{ borderTop: `3px solid ${p.color}` }}>
-                                <span className={s.cardIcon}>{p.icon}</span>
+                                <div style={{ marginBottom: 16 }}>{p.svg}</div>
                                 <h3 className={s.cardTitle}>{p.title}</h3>
                                 <p className={s.cardDesc}>{p.desc}</p>
                             </div>

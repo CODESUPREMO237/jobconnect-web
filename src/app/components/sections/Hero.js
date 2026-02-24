@@ -45,15 +45,15 @@ export default function Hero() {
 
                     <div className={styles.heroStats}>
                         <div className={styles.stat}>
-                            <div className={styles.statNumber}>10K+</div>
+                            <div className={styles.statNumber}>500+</div>
                             <div className={styles.statLabel}>Active Jobs</div>
                         </div>
                         <div className={styles.stat}>
-                            <div className={styles.statNumber}>5K+</div>
+                            <div className={styles.statNumber}>300+</div>
                             <div className={styles.statLabel}>Products</div>
                         </div>
                         <div className={styles.stat}>
-                            <div className={styles.statNumber}>50K+</div>
+                            <div className={styles.statNumber}>1K+</div>
                             <div className={styles.statLabel}>Users</div>
                         </div>
                     </div>

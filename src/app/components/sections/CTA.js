@@ -12,7 +12,7 @@ export default function CTA() {
                     Ready to <span className={styles.highlight}>Transform</span> Your Career?
                 </h2>
                 <p className={`${styles.subtitle} reveal`}>
-                    Join thousands of Cameroonians already using JobConnect to find jobs,
+                    Join Cameroonians already using JobConnect to find jobs,
                     sell products, and grow their network.
                 </p>
 
@@ -33,15 +33,15 @@ export default function CTA() {
 
                 <div className={`${styles.stats} reveal`}>
                     <div className={styles.stat}>
-                        <div className={styles.statNumber}>10K+</div>
+                        <div className={styles.statNumber}>500+</div>
                         <div className={styles.statLabel}>Jobs Posted</div>
                     </div>
                     <div className={styles.stat}>
-                        <div className={styles.statNumber}>5K+</div>
+                        <div className={styles.statNumber}>300+</div>
                         <div className={styles.statLabel}>Products Listed</div>
                     </div>
                     <div className={styles.stat}>
-                        <div className={styles.statNumber}>50K+</div>
+                        <div className={styles.statNumber}>1K+</div>
                         <div className={styles.statLabel}>Happy Users</div>
                     </div>
                     <div className={styles.stat}>

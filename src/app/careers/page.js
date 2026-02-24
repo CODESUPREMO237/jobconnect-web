@@ -5,12 +5,12 @@ import s from '../components/ui/PageContent.module.css';
 export const metadata = { title: 'Careers' };
 
 const POSITIONS = [
-    { title: 'Senior Backend Developer', dept: 'Engineering', location: 'Douala', type: 'Full-time', desc: 'Build scalable APIs and microservices powering JobConnect\'s marketplace and job platform.' },
-    { title: 'Mobile Developer (Flutter)', dept: 'Engineering', location: 'Remote', type: 'Full-time', desc: 'Shape the mobile experience for 50,000+ users across Cameroon and Africa.' },
-    { title: 'Product Designer', dept: 'Design', location: 'Yaoundé', type: 'Full-time', desc: 'Design intuitive user experiences for our mobile and web platforms.' },
-    { title: 'Community Manager', dept: 'Marketing', location: 'Douala', type: 'Full-time', desc: 'Grow and engage our vibrant community of users, sellers, and employers.' },
+    { title: 'Backend Developer (Node.js)', dept: 'Engineering', location: 'Tiko', type: 'Full-time', desc: 'Build scalable APIs and microservices powering JobConnect\'s marketplace and job platform.' },
+    { title: 'Mobile Developer (Flutter)', dept: 'Engineering', location: 'Remote', type: 'Full-time', desc: 'Shape the mobile experience for users across Cameroon and Africa.' },
+    { title: 'UI/UX Designer', dept: 'Design', location: 'Tiko', type: 'Full-time', desc: 'Design intuitive user experiences for our mobile and web platforms.' },
+    { title: 'Community Manager', dept: 'Marketing', location: 'Tiko', type: 'Full-time', desc: 'Grow and engage our vibrant community of users, sellers, and employers.' },
     { title: 'Data Analyst', dept: 'Data', location: 'Remote', type: 'Contract', desc: 'Analyze user behavior and marketplace trends to drive product decisions.' },
-    { title: 'Customer Support Lead', dept: 'Support', location: 'Yaoundé', type: 'Full-time', desc: 'Lead our support team and ensure every user gets world-class assistance.' },
+    { title: 'Customer Support Agent', dept: 'Support', location: 'Tiko', type: 'Full-time', desc: 'Provide world-class support to our growing user base across Cameroon.' },
 ];
 
 const PERKS = [

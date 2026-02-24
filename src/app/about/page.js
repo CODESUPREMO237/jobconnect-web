@@ -12,9 +12,9 @@ const VALUES = [
 ];
 
 const STATS = [
-    { number: '50,000+', label: 'Active Users' },
-    { number: '10,000+', label: 'Jobs Posted' },
-    { number: '5,000+', label: 'Products Listed' },
+    { number: '1,000+', label: 'Active Users' },
+    { number: '500+', label: 'Jobs Posted' },
+    { number: '300+', label: 'Products Listed' },
     { number: '10', label: 'Regions Covered' },
 ];
 
@@ -62,8 +62,8 @@ export default function AboutPage() {
                         <div style={{ display: 'flex', justifyContent: 'center', gap: 48, flexWrap: 'wrap', marginBottom: 32 }}>
                             {STATS.map((stat, i) => (
                                 <div key={i} style={{ textAlign: 'center' }}>
-                                    <div style={{ fontSize: '2rem', fontWeight: 800 }}>{stat.number}</div>
-                                    <div style={{ fontSize: '0.9rem', opacity: 0.7 }}>{stat.label}</div>
+                                    <div style={{ fontSize: '2rem', fontWeight: 800, color: 'var(--white)' }}>{stat.number}</div>
+                                    <div style={{ fontSize: '0.9rem', color: 'rgba(255,255,255,0.85)' }}>{stat.label}</div>
                                 </div>
                             ))}
                         </div>

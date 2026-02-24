@@ -5,9 +5,9 @@ import s from '../components/ui/PageContent.module.css';
 export const metadata = { title: 'Contact' };
 
 const CONTACT_INFO = [
-    { icon: '📧', title: 'Email', value: 'support@jobconnect.cm', href: 'mailto:support@jobconnect.cm' },
-    { icon: '📞', title: 'Phone', value: '+237 6XX XXX XXX', href: 'tel:+237600000000' },
-    { icon: '📍', title: 'Office', value: 'Douala, Cameroon', href: null },
+    { icon: '📧', title: 'Email', value: 'tchabeustephane2@gmail.com', href: 'mailto:tchabeustephane2@gmail.com' },
+    { icon: '📞', title: 'Phone', value: '+237 679 398 551', href: 'tel:+237679398551' },
+    { icon: '📍', title: 'Office', value: 'Tiko, South West Region, Cameroon', href: null },
     { icon: '🕐', title: 'Hours', value: 'Mon–Fri, 8AM–6PM WAT', href: null },
 ];
 
@@ -76,8 +76,8 @@ export default function ContactPage() {
                                 <span className={s.cardIcon}>💼</span>
                                 <h3 className={s.cardTitle}>Partnership Inquiries</h3>
                                 <p className={s.cardDesc}>Interested in partnering with JobConnect? Let&apos;s talk.</p>
-                                <a href="mailto:partnerships@jobconnect.cm" style={{ display: 'inline-block', marginTop: 12, color: 'var(--primary)', fontWeight: 600, textDecoration: 'none' }}>
-                                    partnerships@jobconnect.cm →
+                                <a href="mailto:tchabeustephane2@gmail.com" style={{ display: 'inline-block', marginTop: 12, color: 'var(--primary)', fontWeight: 600, textDecoration: 'none' }}>
+                                    tchabeustephane2@gmail.com →
                                 </a>
                             </div>
                         </div>

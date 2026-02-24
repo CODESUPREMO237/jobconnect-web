@@ -5,12 +5,12 @@ import s from '../components/ui/PageContent.module.css';
 export const metadata = { title: 'Marketplace' };
 
 const CATEGORIES = [
-    { icon: '📱', title: 'Electronics', count: '1,200+', desc: 'Phones, laptops, tablets, and accessories from verified sellers.' },
-    { icon: '👗', title: 'Fashion', count: '800+', desc: 'Clothing, shoes, and accessories for men, women, and kids.' },
-    { icon: '🏠', title: 'Home & Living', count: '600+', desc: 'Furniture, kitchen appliances, and home decor.' },
-    { icon: '🚗', title: 'Vehicles', count: '400+', desc: 'Cars, motorcycles, and spare parts from dealers across Cameroon.' },
-    { icon: '📚', title: 'Books & Media', count: '350+', desc: 'Textbooks, novels, and educational materials at great prices.' },
-    { icon: '🔧', title: 'Services', count: '500+', desc: 'Professional services — plumbing, tutoring, photography, and more.' },
+    { icon: '📱', title: 'Electronics', count: '80+', desc: 'Phones, laptops, tablets, and accessories from verified sellers.' },
+    { icon: '👗', title: 'Fashion', count: '50+', desc: 'Clothing, shoes, and accessories for men, women, and kids.' },
+    { icon: '🏠', title: 'Home & Living', count: '35+', desc: 'Furniture, kitchen appliances, and home decor.' },
+    { icon: '🚗', title: 'Vehicles', count: '25+', desc: 'Cars, motorcycles, and spare parts from dealers across Cameroon.' },
+    { icon: '📚', title: 'Books & Media', count: '20+', desc: 'Textbooks, novels, and educational materials at great prices.' },
+    { icon: '🔧', title: 'Services', count: '40+', desc: 'Professional services — plumbing, tutoring, photography, and more.' },
 ];
 
 const WHY_SELL = [
@@ -64,7 +64,7 @@ export default function MarketplacePage() {
 
                     <div className={`${s.pageCta} reveal`}>
                         <h3 className={s.pageCtaTitle}>Start Selling for Free</h3>
-                        <p className={s.pageCtaDesc}>Join 5,000+ sellers already growing their business on JobConnect.</p>
+                        <p className={s.pageCtaDesc}>Join sellers already growing their business on JobConnect.</p>
                         <Link href="/download" className={s.pageCtaBtn}>Open Your Shop →</Link>
                     </div>
                 </div>
