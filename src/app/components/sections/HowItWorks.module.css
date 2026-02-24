@@ -1,0 +1,141 @@
+.howItWorks {
+    background: var(--grey-50);
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    position: relative;
+}
+
+/* Connecting line */
+.steps::before {
+    content: '';
+    position: absolute;
+    top: 48px;
+    left: 15%;
+    right: 15%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent));
+    border-radius: 4px;
+    z-index: 0;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.stepNumber {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 24px;
+    position: relative;
+    transition: all var(--dur) var(--ease);
+}
+
+.stepNumber::after {
+    content: '';
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    border: 2px dashed;
+    opacity: 0.3;
+    animation: spin 20s linear infinite;
+}
+
+.step:nth-child(1) .stepNumber {
+    background: rgba(99, 102, 241, 0.1);
+    color: var(--primary);
+}
+
+.step:nth-child(1) .stepNumber::after {
+    border-color: var(--primary);
+}
+
+.step:nth-child(2) .stepNumber {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--secondary);
+}
+
+.step:nth-child(2) .stepNumber::after {
+    border-color: var(--secondary);
+}
+
+.step:nth-child(3) .stepNumber {
+    background: rgba(245, 158, 11, 0.1);
+    color: var(--accent);
+}
+
+.step:nth-child(3) .stepNumber::after {
+    border-color: var(--accent);
+}
+
+.step:hover .stepNumber {
+    transform: scale(1.1);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.stepIcon {
+    font-size: 2.2rem;
+    margin-bottom: 4px;
+}
+
+.stepTitle {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.stepDesc {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    max-width: 280px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .steps {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .steps::before {
+        top: 0;
+        bottom: 0;
+        left: 48px;
+        right: auto;
+        width: 3px;
+        height: auto;
+    }
+
+    .step {
+        flex-direction: row;
+        text-align: left;
+        gap: 24px;
+    }
+
+    .stepNumber {
+        flex-shrink: 0;
+        width: 72px;
+        height: 72px;
+        font-size: 1.5rem;
+        margin-bottom: 0;
+    }
+
+    .stepDesc {
+        max-width: none;
+    }
+}

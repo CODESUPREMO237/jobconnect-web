@@ -1,0 +1,241 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    padding: 0 24px;
+    transition: all var(--dur) var(--ease);
+}
+
+.navbar.scrolled {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.04);
+}
+
+.navbarInner {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    text-decoration: none;
+}
+
+.navbar:not(.scrolled) .logo {
+    color: var(--white);
+}
+
+.logoIcon {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    object-fit: contain;
+}
+
+.logoGradient {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Nav Links */
+.navLinks {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+}
+
+.navLink {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: color var(--dur) var(--ease);
+    cursor: pointer;
+    text-decoration: none;
+    position: relative;
+}
+
+.navLink::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--primary);
+    border-radius: 1px;
+    transform: scaleX(0);
+    transition: transform var(--dur) var(--ease);
+}
+
+.navLink.active::after,
+.navLink:hover::after {
+    transform: scaleX(1);
+}
+
+.navLink.active {
+    color: var(--primary);
+}
+
+.navbar:not(.scrolled) .navLink {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.navLink:hover {
+    color: var(--primary);
+}
+
+.navbar:not(.scrolled) .navLink:hover {
+    color: var(--white);
+}
+
+.navbar:not(.scrolled) .navLink.active {
+    color: var(--white);
+}
+
+.navbar:not(.scrolled) .navLink::after {
+    background: var(--white);
+}
+
+.navCta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 22px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    border-radius: var(--radius-md);
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    font-weight: 600;
+    box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
+    transition: all var(--dur) var(--ease);
+    text-decoration: none;
+}
+
+.navCta:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* Mobile Menu Toggle */
+.menuToggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    z-index: 1001;
+}
+
+.menuBar {
+    width: 24px;
+    height: 2.5px;
+    background: var(--text-primary);
+    border-radius: 2px;
+    transition: all var(--dur) var(--ease);
+}
+
+.navbar:not(.scrolled) .menuBar {
+    background: var(--white);
+}
+
+.menuToggle.open .menuBar:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+}
+
+.menuToggle.open .menuBar:nth-child(2) {
+    opacity: 0;
+}
+
+.menuToggle.open .menuBar:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+}
+
+/* Mobile Menu Overlay */
+.mobileMenu {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .navLinks {
+        display: none;
+    }
+
+    .menuToggle {
+        display: flex;
+    }
+
+    .mobileMenu {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: var(--white);
+        z-index: 999;
+        padding: 100px 32px 40px;
+        gap: 8px;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity var(--dur) var(--ease);
+    }
+
+    .mobileMenu.open {
+        opacity: 1;
+        pointer-events: all;
+    }
+
+    .mobileLink {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: var(--text-primary);
+        padding: 16px 0;
+        border-bottom: 1px solid var(--border);
+        cursor: pointer;
+        transition: color var(--dur) var(--ease);
+        text-decoration: none;
+    }
+
+    .mobileLink:hover {
+        color: var(--primary);
+    }
+
+    .mobileCta {
+        display: block;
+        margin-top: 24px;
+        padding: 16px;
+        border-radius: var(--radius-md);
+        background: var(--primary);
+        color: var(--white);
+        font-size: 1.1rem;
+        font-weight: 600;
+        border: none;
+        text-align: center;
+        text-decoration: none;
+        box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
+    }
+}
