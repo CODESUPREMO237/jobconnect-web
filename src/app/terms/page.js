@@ -15,14 +15,14 @@ export default function TermsPage() {
             <div className={s.legalContent}>
                 <h2>1. Acceptance of Terms</h2>
                 <p>
-                    By accessing or using the JobConnect platform (&quot;Platform&quot;), including our mobile
+                    By accessing or using the HireNest platform (&quot;Platform&quot;), including our mobile
                     application and website, you agree to be bound by these Terms of Service. If you
                     do not agree to these terms, please do not use our Platform.
                 </p>
 
                 <h2>2. Eligibility</h2>
                 <p>
-                    You must be at least 16 years old to create an account. By using JobConnect,
+                    You must be at least 16 years old to create an account. By using HireNest,
                     you represent that you meet this age requirement and that all registration
                     information you provide is accurate and truthful.
                 </p>
@@ -41,14 +41,14 @@ export default function TermsPage() {
 
                 <h2>4. Job Listings</h2>
                 <p>
-                    Employers are solely responsible for the accuracy of job listings posted on JobConnect.
+                    Employers are solely responsible for the accuracy of job listings posted on HireNest.
                     We do not guarantee the authenticity of any job listing and recommend that users
-                    exercise due diligence. JobConnect is not an employer and does not provide jobs directly.
+                    exercise due diligence. HireNest is not an employer and does not provide jobs directly.
                 </p>
 
                 <h2>5. Marketplace</h2>
                 <p>
-                    JobConnect acts as a platform to connect buyers and sellers. We are not a party to
+                    HireNest acts as a platform to connect buyers and sellers. We are not a party to
                     any transaction between users. Sellers are responsible for the accuracy of product
                     descriptions, pricing, and fulfillment. Buyers should verify products before purchase.
                 </p>
@@ -61,7 +61,7 @@ export default function TermsPage() {
 
                 <h2>6. Payments</h2>
                 <p>
-                    Payments on JobConnect are processed through MTN Mobile Money and Orange Money.
+                    Payments on HireNest are processed through MTN Mobile Money and Orange Money.
                     By using our payment features, you agree to the terms and conditions of the
                     respective mobile money provider. Transaction fees may apply as displayed
                     before each transaction.
@@ -81,8 +81,8 @@ export default function TermsPage() {
 
                 <h2>8. Intellectual Property</h2>
                 <p>
-                    The JobConnect name, logo, and all related trademarks, service marks, and content
-                    are the property of JobConnect and are protected by intellectual property laws.
+                    The HireNest name, logo, and all related trademarks, service marks, and content
+                    are the property of HireNest and are protected by intellectual property laws.
                     You may not use our branding without prior written consent.
                 </p>
 
@@ -95,7 +95,7 @@ export default function TermsPage() {
 
                 <h2>10. Limitation of Liability</h2>
                 <p>
-                    JobConnect is provided &quot;as is&quot; without warranties of any kind. We are not liable
+                    HireNest is provided &quot;as is&quot; without warranties of any kind. We are not liable
                     for any damages arising from your use of the Platform, including but not limited to
                     losses from marketplace transactions, job applications, or service interruptions.
                 </p>
@@ -109,7 +109,7 @@ export default function TermsPage() {
                 <h2>12. Contact</h2>
                 <p>
                     For questions about these Terms, please contact us at{' '}
-                    <a href="mailto:legal@jobconnect.cm" style={{ color: 'var(--primary)' }}>legal@jobconnect.cm</a>.
+                    <a href="mailto:legal@hirenest.com" style={{ color: 'var(--primary)' }}>legal@hirenest.com</a>.
                 </p>
             </div>
         </>

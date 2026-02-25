@@ -47,7 +47,7 @@ export default function MarketplacePage() {
                     <div className={s.split} style={{ marginTop: 80 }}>
                         <div className={`${s.splitVisual} reveal`}>🛒</div>
                         <div className={s.splitText}>
-                            <h2 className={s.sectionTitle}>Why Sell on JobConnect?</h2>
+                            <h2 className={s.sectionTitle}>Why Sell on HireNest?</h2>
                             <div className={s.featureList}>
                                 {WHY_SELL.map((f, i) => (
                                     <div key={i} className={`${s.featureItem} reveal`}>
@@ -64,7 +64,7 @@ export default function MarketplacePage() {
 
                     <div className={`${s.pageCta} reveal`}>
                         <h3 className={s.pageCtaTitle}>Start Selling for Free</h3>
-                        <p className={s.pageCtaDesc}>Join sellers already growing their business on JobConnect.</p>
+                        <p className={s.pageCtaDesc}>Join sellers already growing their business on HireNest.</p>
                         <Link href="/download" className={s.pageCtaBtn}>Open Your Shop →</Link>
                     </div>
                 </div>

@@ -31,7 +31,7 @@ const STORES = [
 ];
 
 const STEPS = [
-    { step: '1', title: 'Download the App', desc: 'Get JobConnect from App Store or Google Play. It\'s free!' },
+    { step: '1', title: 'Download the App', desc: 'Get HireNest from App Store or Google Play. It\'s free!' },
     { step: '2', title: 'Create Your Account', desc: 'Sign up with your phone number or email in under 60 seconds.' },
     { step: '3', title: 'Build Your Profile', desc: 'Add your skills, experience, or list your first product for sale.' },
     { step: '4', title: 'Start Connecting', desc: 'Search jobs, browse the marketplace, and chat with opportunities.' },
@@ -42,7 +42,7 @@ export default function DownloadPage() {
         <>
             <PageHeader
                 badge="📲 Download"
-                title="Get JobConnect"
+                title="Get HireNest"
                 highlight="for Free"
                 subtitle="Available on iOS and Android. Download now and join users across Cameroon."
             />

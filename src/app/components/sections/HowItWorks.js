@@ -5,7 +5,7 @@ const STEPS = [
         number: '1',
         icon: '📲',
         title: 'Download the App',
-        desc: 'Get JobConnect from the App Store or Google Play. Setup takes less than a minute.',
+        desc: 'Get HireNest from the App Store or Google Play. Setup takes less than a minute.',
     },
     {
         number: '2',

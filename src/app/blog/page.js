@@ -6,7 +6,7 @@ export const metadata = { title: 'Blog' };
 
 const POSTS = [
     { date: 'Feb 20, 2026', category: 'Product', title: 'Introducing Smart Job Matching', desc: 'Our new AI-powered matching engine analyzes your profile to recommend the most relevant job opportunities.', slug: 'smart-job-matching' },
-    { date: 'Feb 15, 2026', category: 'Marketplace', title: 'How to Sell Safely on JobConnect', desc: 'Top tips for verifying buyers, setting fair prices, and using secure mobile money payments.', slug: 'sell-safely' },
+    { date: 'Feb 15, 2026', category: 'Marketplace', title: 'How to Sell Safely on HireNest', desc: 'Top tips for verifying buyers, setting fair prices, and using secure mobile money payments.', slug: 'sell-safely' },
     { date: 'Feb 10, 2026', category: 'Engineering', title: 'Building Real-time Chat with Socket.IO', desc: 'A behind-the-scenes look at how we built our real-time chat infrastructure for reliability at scale.', slug: 'realtime-chat' },
     { date: 'Feb 5, 2026', category: 'Community', title: 'Growing Our User Base in Cameroon', desc: 'How we\'re building a thriving community of job seekers, employers, and marketplace sellers.', slug: 'growing-user-base' },
     { date: 'Jan 28, 2026', category: 'Tips', title: '5 Resume Tips to Land Your Dream Job', desc: 'Expert advice on crafting a standout resume that gets you noticed by Cameroon\'s top employers.', slug: 'resume-tips' },

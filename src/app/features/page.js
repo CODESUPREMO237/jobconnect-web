@@ -23,7 +23,7 @@ export default function FeaturesPage() {
                 badge="✨ All Features"
                 title="Everything You Need,"
                 highlight="In One App"
-                subtitle="JobConnect combines powerful job search, a secure marketplace, and real-time communication — purpose-built for Cameroon."
+                subtitle="HireNest combines powerful job search, a secure marketplace, and real-time communication — purpose-built for Cameroon."
             />
             <section className={s.pageBody}>
                 <div className={s.pageInner}>
@@ -38,7 +38,7 @@ export default function FeaturesPage() {
                     </div>
                     <div className={`${s.pageCta} reveal`}>
                         <h3 className={s.pageCtaTitle}>Ready to get started?</h3>
-                        <p className={s.pageCtaDesc}>Download JobConnect and experience all these features for free.</p>
+                        <p className={s.pageCtaDesc}>Download HireNest and experience all these features for free.</p>
                         <Link href="/download" className={s.pageCtaBtn}>Download Now →</Link>
                     </div>
                 </div>

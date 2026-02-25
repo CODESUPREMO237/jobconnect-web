@@ -2,16 +2,16 @@ import Link from 'next/link';
 import styles from './MarketplacePreview.module.css';
 
 const PRODUCTS = [
-    { name: 'iPhone 15 Pro', price: '450,000 XAF', emoji: '📱', bg: '#EEF2FF', badge: 'New', badgeColor: '#10B981', location: 'Douala' },
-    { name: 'MacBook Air M2', price: '680,000 XAF', emoji: '💻', bg: '#ECFDF5', badge: 'Hot', badgeColor: '#EF4444', location: 'Yaoundé' },
-    { name: 'Nike Air Max', price: '35,000 XAF', emoji: '👟', bg: '#FEF3C7', badge: 'Sale', badgeColor: '#F59E0B', location: 'Bamenda' },
-    { name: 'Gaming Chair', price: '95,000 XAF', emoji: '🪑', bg: '#F3E8FF', badge: 'Top', badgeColor: '#8B5CF6', location: 'Douala' },
+    { name: 'iPhone 15 Pro', price: '450,000 XAF', emoji: '📱', bg: '#EEF2FF', badge: 'New', badgeColor: 'var(--secondary)', location: 'Douala' },
+    { name: 'MacBook Air M2', price: '680,000 XAF', emoji: '💻', bg: '#ECFDF5', badge: 'Hot', badgeColor: 'var(--error)', location: 'Yaoundé' },
+    { name: 'Nike Air Max', price: '35,000 XAF', emoji: '👟', bg: '#FEF3C7', badge: 'Sale', badgeColor: 'var(--accent)', location: 'Bamenda' },
+    { name: 'Gaming Chair', price: '95,000 XAF', emoji: '🪑', bg: '#F3E8FF', badge: 'Top', badgeColor: 'var(--cta)', location: 'Douala' },
 ];
 
 const FEATURES = [
-    { icon: '🔒', bg: 'rgba(16,185,129,0.1)', title: 'Secure Payments', desc: 'MTN MoMo & Orange Money' },
-    { icon: '📦', bg: 'rgba(99,102,241,0.1)', title: 'Verified Sellers', desc: 'Trusted marketplace community' },
-    { icon: '💬', bg: 'rgba(245,158,11,0.1)', title: 'Direct Chat', desc: 'Negotiate with sellers in real-time' },
+    { icon: '🔒', bg: 'rgba(var(--secondary-rgb), 0.1)', title: 'Secure Payments', desc: 'MTN MoMo & Orange Money' },
+    { icon: '📦', bg: 'rgba(var(--primary-rgb), 0.1)', title: 'Verified Sellers', desc: 'Trusted marketplace community' },
+    { icon: '💬', bg: 'rgba(var(--accent-rgb), 0.1)', title: 'Direct Chat', desc: 'Negotiate with sellers in real-time' },
 ];
 
 export default function MarketplacePreview() {

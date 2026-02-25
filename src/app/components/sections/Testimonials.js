@@ -2,25 +2,25 @@ import styles from './Testimonials.module.css';
 
 const TESTIMONIALS = [
     {
-        text: 'I found my dream job as a software developer in Douala within 2 weeks of using JobConnect. The real-time chat made interviews so smooth!',
+        text: 'I found my dream job as a software developer in Douala within 2 weeks of using HireNest. The real-time chat made interviews so smooth!',
         name: 'Acha Ndi',
         role: 'Software Developer',
         avatar: 'AN',
-        bg: 'linear-gradient(135deg, #6366F1, #818CF8)',
+        bg: 'linear-gradient(135deg, var(--primary-light), var(--primary))',
     },
     {
         text: 'As a small business owner, the marketplace has been incredible. I sell electronics and get paid instantly via MTN MoMo. Game changer!',
         name: 'Fotso Marcel',
         role: 'Tech Store Owner',
         avatar: 'FM',
-        bg: 'linear-gradient(135deg, #10B981, #34D399)',
+        bg: 'linear-gradient(135deg, var(--secondary-light), var(--secondary))',
     },
     {
         text: 'The best platform for employers in Cameroon. I posted a job and received 50+ qualified applications in just 3 days. Highly recommend!',
         name: 'Ngon Marie',
         role: 'HR Manager, TechCorp',
         avatar: 'NM',
-        bg: 'linear-gradient(135deg, #F59E0B, #FBBF24)',
+        bg: 'linear-gradient(135deg, var(--accent-light), var(--accent))',
     },
 ];
 
@@ -32,7 +32,7 @@ export default function Testimonials() {
                 <h2 className="section__title reveal">Loved by Thousands</h2>
                 <p className="section__subtitle reveal">
                     See what our users across Cameroon have to say about their experience
-                    with JobConnect.
+                    with HireNest.
                 </p>
 
                 <div className={styles.grid}>

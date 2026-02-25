@@ -42,10 +42,12 @@
 }
 
 .logoIcon {
-    width: 40px;
-    height: 40px;
+    width: 56px;
+    height: 56px;
     border-radius: var(--radius-md);
     object-fit: contain;
+    background: transparent;
+    display: block;
 }
 
 .logoGradient {

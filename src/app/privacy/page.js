@@ -15,7 +15,7 @@ export default function PrivacyPage() {
             <div className={s.legalContent}>
                 <h2>1. Introduction</h2>
                 <p>
-                    JobConnect (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your privacy.
+                    HireNest (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your privacy.
                     This Privacy Policy explains how we collect, use, disclose, and safeguard your information
                     when you use our mobile application and website (collectively, the &quot;Platform&quot;).
                 </p>
@@ -98,7 +98,7 @@ export default function PrivacyPage() {
                 <h2>10. Contact Us</h2>
                 <p>
                     If you have questions about this Privacy Policy, please contact us at{' '}
-                    <a href="mailto:privacy@jobconnect.cm" style={{ color: 'var(--primary)' }}>privacy@jobconnect.cm</a>.
+                    <a href="mailto:privacy@hirenest.com" style={{ color: 'var(--primary)' }}>privacy@hirenest.com</a>.
                 </p>
             </div>
         </>

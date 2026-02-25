@@ -12,7 +12,7 @@ export default function CTA() {
                     Ready to <span className={styles.highlight}>Transform</span> Your Career?
                 </h2>
                 <p className={`${styles.subtitle} reveal`}>
-                    Join Cameroonians already using JobConnect to find jobs,
+                    Join people already using HireNest to find jobs,
                     sell products, and grow their network.
                 </p>
 

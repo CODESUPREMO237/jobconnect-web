@@ -46,7 +46,7 @@ export default function Features() {
                 <span className="section__badge reveal">✨ Features</span>
                 <h2 className="section__title reveal">Everything You Need, One App</h2>
                 <p className="section__subtitle reveal">
-                    JobConnect combines job searching, marketplace, chat, and mobile money
+                    HireNest combines job searching, marketplace, chat, and mobile money
                     payments into a single seamless experience.
                 </p>
 

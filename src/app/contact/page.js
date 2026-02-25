@@ -75,7 +75,7 @@ export default function ContactPage() {
                             <div className={`${s.card} reveal`} style={{ marginTop: 24, textAlign: 'center', background: 'linear-gradient(135deg, rgba(99,102,241,0.05), rgba(16,185,129,0.05))' }}>
                                 <span className={s.cardIcon}>💼</span>
                                 <h3 className={s.cardTitle}>Partnership Inquiries</h3>
-                                <p className={s.cardDesc}>Interested in partnering with JobConnect? Let&apos;s talk.</p>
+                                <p className={s.cardDesc}>Interested in partnering with HireNest? Let&apos;s talk.</p>
                                 <a href="mailto:tchabeustephane2@gmail.com" style={{ display: 'inline-block', marginTop: 12, color: 'var(--primary)', fontWeight: 600, textDecoration: 'none' }}>
                                     tchabeustephane2@gmail.com →
                                 </a>

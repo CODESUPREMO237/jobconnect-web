@@ -37,8 +37,8 @@ export default function Navbar() {
             <div className={styles.navbarInner}>
                 {/* Logo */}
                 <Link href="/" className={styles.logo}>
-                    <img src="/app_icon.png" alt="JC" className={styles.logoIcon} />
-                    <span>Job<span className={styles.logoGradient}>Connect</span></span>
+                    <img src="/app_icon.png" alt="HN" className={styles.logoIcon} />
+                    <span>Hire<span className={styles.logoGradient}>Nest</span></span>
                 </Link>
 
                 {/* Desktop Links */}

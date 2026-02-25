@@ -39,7 +39,7 @@ export default function ChatPage() {
                             <h2 className={s.sectionTitle}>Chat That Works for You</h2>
                             <p className={s.sectionDesc}>
                                 Whether you&apos;re negotiating a product price or discussing interview details
-                                with a potential employer, JobConnect&apos;s chat keeps everything organized.
+                                with a potential employer, HireNest&apos;s chat keeps everything organized.
                             </p>
                             <div className={s.featureList}>
                                 <div className={`${s.featureItem} reveal`}>
@@ -63,7 +63,7 @@ export default function ChatPage() {
 
                     <div className={`${s.pageCta} reveal`}>
                         <h3 className={s.pageCtaTitle}>Start Connecting Today</h3>
-                        <p className={s.pageCtaDesc}>Download JobConnect and chat with employers and sellers instantly.</p>
+                        <p className={s.pageCtaDesc}>Download HireNest and chat with employers and sellers instantly.</p>
                         <Link href="/download" className={s.pageCtaBtn}>Get Started →</Link>
                     </div>
                 </div>

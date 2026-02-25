@@ -33,14 +33,14 @@ export default function AboutPage() {
                         <div className={s.splitText}>
                             <h2 className={s.sectionTitle}>Our Story</h2>
                             <p className={s.sectionDesc} style={{ maxWidth: '100%' }}>
-                                JobConnect was born from a simple observation: Cameroonians needed a single
+                                HireNest was born from a simple observation: Cameroonians needed a single
                                 platform that combines job search, buying & selling, and real-time communication —
                                 all powered by mobile money, the backbone of daily transactions.
                             </p>
                             <p className={s.sectionDesc} style={{ marginTop: 16, maxWidth: '100%' }}>
                                 We launched with a mission to eliminate the friction between opportunity and action.
                                 Whether you&apos;re a fresh graduate looking for your first job, a small business owner
-                                selling products, or an employer searching for talent — JobConnect brings everyone
+                                selling products, or an employer searching for talent — HireNest brings everyone
                                 together on one powerful platform.
                             </p>
                         </div>

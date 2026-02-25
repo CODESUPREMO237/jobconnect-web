@@ -32,9 +32,9 @@ export default function Footer() {
                     {/* Brand */}
                     <div className={styles.brand}>
                         <Link href="/" className={styles.logoRow}>
-                            <img src="/app_icon.png" alt="JC" className={styles.logoIcon} />
+                            <img src="/app_icon.png" alt="HN" className={styles.logoIcon} />
                             <span className={styles.logoText}>
-                                Job<span className={styles.logoGradient}>Connect</span>
+                                Hire<span className={styles.logoGradient}>Nest</span>
                             </span>
                         </Link>
                         <p className={styles.brandDesc}>
@@ -94,7 +94,7 @@ export default function Footer() {
                 {/* Bottom Bar */}
                 <div className={styles.bottom}>
                     <p className={styles.copyright}>
-                        © {new Date().getFullYear()} JobConnect. All rights reserved.
+                        © {new Date().getFullYear()} HireNest. All rights reserved.
                     </p>
                     <div className={styles.bottomLinks}>
                         <Link href="/privacy" className={styles.bottomLink}>Privacy Policy</Link>

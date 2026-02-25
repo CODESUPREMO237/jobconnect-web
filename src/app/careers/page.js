@@ -5,7 +5,7 @@ import s from '../components/ui/PageContent.module.css';
 export const metadata = { title: 'Careers' };
 
 const POSITIONS = [
-    { title: 'Backend Developer (Node.js)', dept: 'Engineering', location: 'Tiko', type: 'Full-time', desc: 'Build scalable APIs and microservices powering JobConnect\'s marketplace and job platform.' },
+    { title: 'Backend Developer (Node.js)', dept: 'Engineering', location: 'Tiko', type: 'Full-time', desc: 'Build scalable APIs and microservices powering HireNest\'s marketplace and job platform.' },
     { title: 'Mobile Developer (Flutter)', dept: 'Engineering', location: 'Remote', type: 'Full-time', desc: 'Shape the mobile experience for users across Cameroon and Africa.' },
     { title: 'UI/UX Designer', dept: 'Design', location: 'Tiko', type: 'Full-time', desc: 'Design intuitive user experiences for our mobile and web platforms.' },
     { title: 'Community Manager', dept: 'Marketing', location: 'Tiko', type: 'Full-time', desc: 'Grow and engage our vibrant community of users, sellers, and employers.' },
@@ -50,7 +50,7 @@ export default function CareersPage() {
                         ))}
                     </div>
 
-                    <h2 className={s.sectionTitle} style={{ marginTop: 80 }}>Why JobConnect?</h2>
+                    <h2 className={s.sectionTitle} style={{ marginTop: 80 }}>Why HireNest?</h2>
                     <div className={`${s.grid} ${s.grid2}`}>
                         {PERKS.map((p, i) => (
                             <div key={i} className={`${s.card} reveal`}>

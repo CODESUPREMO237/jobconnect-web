@@ -5,15 +5,15 @@ import ScrollReveal from './components/ui/ScrollReveal';
 
 export const metadata = {
   title: {
-    default: 'JobConnect — Jobs & Marketplace for Cameroon',
-    template: '%s | JobConnect',
+    default: 'HireNest — Jobs & Marketplace Platform',
+    template: '%s | HireNest',
   },
-  description: 'Find jobs, buy & sell products, and connect with employers and sellers across Cameroon. Download JobConnect today.',
+  description: 'Find jobs, buy & sell products, and connect with employers and sellers. Download HireNest today.',
   openGraph: {
-    title: 'JobConnect — Jobs & Marketplace for Cameroon',
+    title: 'HireNest — Jobs & Marketplace Platform',
     description: 'Your career and marketplace in one app. Browse jobs, trade products, and chat in real-time.',
     type: 'website',
-    siteName: 'JobConnect',
+    siteName: 'HireNest',
   },
   icons: {
     icon: '/app_icon.png',

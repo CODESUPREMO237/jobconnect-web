@@ -65,7 +65,7 @@ export default function Hero() {
                         <div className={styles.phoneScreen}>
                             <div className={styles.screenHeader}>
                                 <div className={styles.screenHeaderTitle}>Welcome Back</div>
-                                <div className={styles.screenHeaderMain}>JobConnect</div>
+                                <div className={styles.screenHeaderMain}>HireNest</div>
                             </div>
                             <div className={styles.screenCards}>
                                 <div className={styles.screenCard}>
@@ -74,7 +74,7 @@ export default function Hero() {
                                         <div className={styles.screenCardTitle}>UI/UX Designer</div>
                                         <div className={styles.screenCardSub}>TechCorp • Douala</div>
                                     </div>
-                                    <span className={styles.screenCardBadge} style={{ background: 'rgba(16,185,129,0.15)', color: '#34D399' }}>New</span>
+                                    <span className={styles.screenCardBadge} style={{ background: 'rgba(var(--secondary-rgb), 0.15)', color: 'var(--secondary)' }}>New</span>
                                 </div>
                                 <div className={styles.screenCard}>
                                     <div className={styles.screenCardIcon} style={{ background: 'rgba(245,158,11,0.15)' }}>📱</div>
@@ -82,7 +82,7 @@ export default function Hero() {
                                         <div className={styles.screenCardTitle}>iPhone 14 Pro</div>
                                         <div className={styles.screenCardSub}>350,000 XAF • Yaoundé</div>
                                     </div>
-                                    <span className={styles.screenCardBadge} style={{ background: 'rgba(99,102,241,0.15)', color: '#818CF8' }}>Hot</span>
+                                    <span className={styles.screenCardBadge} style={{ background: 'rgba(var(--primary-rgb), 0.15)', color: 'var(--primary)' }}>Hot</span>
                                 </div>
                                 <div className={styles.screenCard}>
                                     <div className={styles.screenCardIcon} style={{ background: 'rgba(16,185,129,0.15)' }}>💬</div>
@@ -90,7 +90,7 @@ export default function Hero() {
                                         <div className={styles.screenCardTitle}>New Message</div>
                                         <div className={styles.screenCardSub}>From: Employer ABC</div>
                                     </div>
-                                    <span className={styles.screenCardBadge} style={{ background: 'rgba(239,68,68,0.15)', color: '#F87171' }}>3</span>
+                                    <span className={styles.screenCardBadge} style={{ background: 'rgba(var(--error-rgb), 0.15)', color: 'var(--error)' }}>3</span>
                                 </div>
                                 <div className={styles.screenCard}>
                                     <div className={styles.screenCardIcon} style={{ background: 'rgba(139,92,246,0.15)' }}>📊</div>
@@ -98,7 +98,7 @@ export default function Hero() {
                                         <div className={styles.screenCardTitle}>Application Update</div>
                                         <div className={styles.screenCardSub}>Shortlisted for review</div>
                                     </div>
-                                    <span className={styles.screenCardBadge} style={{ background: 'rgba(16,185,129,0.15)', color: '#34D399' }}>✓</span>
+                                    <span className={styles.screenCardBadge} style={{ background: 'rgba(var(--secondary-rgb), 0.15)', color: 'var(--secondary)' }}>✓</span>
                                 </div>
                             </div>
                             <div className={styles.screenNav}>
@@ -113,13 +113,13 @@ export default function Hero() {
                         </div>
                     </div>
                     <div className={`${styles.floatingBadge} ${styles.badge1}`}>
-                        <div className={styles.badgeIcon} style={{ background: 'rgba(16,185,129,0.2)' }}>✅</div>Payment Received!
+                        <div className={styles.badgeIcon} style={{ background: 'rgba(var(--secondary-rgb), 0.2)' }}>✅</div>Payment Received!
                     </div>
                     <div className={`${styles.floatingBadge} ${styles.badge2}`}>
-                        <div className={styles.badgeIcon} style={{ background: 'rgba(245,158,11,0.2)' }}>📱</div>MTN MoMo
+                        <div className={styles.badgeIcon} style={{ background: 'rgba(var(--accent-rgb), 0.2)' }}>📱</div>MTN MoMo
                     </div>
                     <div className={`${styles.floatingBadge} ${styles.badge3}`}>
-                        <div className={styles.badgeIcon} style={{ background: 'rgba(99,102,241,0.2)' }}>🎯</div>Job Match 95%
+                        <div className={styles.badgeIcon} style={{ background: 'rgba(var(--primary-rgb), 0.2)' }}>🎯</div>Job Match 95%
                     </div>
                 </div>
             </div>

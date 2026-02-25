@@ -5,13 +5,13 @@ import s from '../components/ui/PageContent.module.css';
 export const metadata = { title: 'Help Center' };
 
 const FAQS = [
-    { q: 'How do I create an account?', a: 'Download JobConnect from the App Store or Google Play. Tap "Sign Up" and enter your phone number or email. You\'ll receive a verification code to confirm your account. The whole process takes under 60 seconds.' },
+    { q: 'How do I create an account?', a: 'Download HireNest from the App Store or Google Play. Tap "Sign Up" and enter your phone number or email. You\'ll receive a verification code to confirm your account. The whole process takes under 60 seconds.' },
     { q: 'How do I search for jobs?', a: 'Go to the Jobs tab and use the search bar to find positions by title, company, or location. Use filters to narrow results by job type, salary range, experience level, and industry.' },
     { q: 'How do I list a product for sale?', a: 'Go to the Marketplace tab and tap the "+" button. Add photos, a title, description, price, and your location. Your listing will be live within minutes after a quick review.' },
-    { q: 'How do payments work?', a: 'JobConnect supports MTN Mobile Money and Orange Money. When buying a product, choose your preferred payment method and confirm the transaction. Sellers receive payouts directly to their mobile money wallet.' },
+    { q: 'How do payments work?', a: 'HireNest supports MTN Mobile Money and Orange Money. When buying a product, choose your preferred payment method and confirm the transaction. Sellers receive payouts directly to their mobile money wallet.' },
     { q: 'Is my data safe?', a: 'Yes. We use bank-level encryption to protect your data. We never share your personal information with third parties without your consent. See our Privacy Policy for full details.' },
-    { q: 'How do I report a problem?', a: 'You can report issues directly in the app by going to Settings > Help & Support > Report a Problem. You can also email us at support@jobconnect.cm.' },
-    { q: 'Can I use JobConnect outside Cameroon?', a: 'JobConnect is currently optimized for users in Cameroon. While the app works globally, job listings, marketplace products, and mobile money features are focused on the Cameroonian market.' },
+    { q: 'How do I report a problem?', a: 'You can report issues directly in the app by going to Settings > Help & Support > Report a Problem. You can also email us at support@hirenest.com.' },
+    { q: 'Can I use HireNest outside Cameroon?', a: 'HireNest is currently optimized for users in Cameroon. While the app works globally, job listings, marketplace products, and mobile money features are focused on the Cameroonian market.' },
     { q: 'How do I delete my account?', a: 'Go to Settings > Account > Delete Account. You\'ll need to confirm your decision. Please note that account deletion is permanent and all your data will be removed within 30 days.' },
 ];
 
