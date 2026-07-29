@@ -81,7 +81,7 @@ export default function DownloadPage() {
 
                     <h2 className={s.sectionTitle} style={{ textAlign: 'center', marginTop: 80 }}>How It Works</h2>
                     <p className={s.sectionDesc} style={{ textAlign: 'center', margin: '0 auto 40px' }}>Get started in four easy steps.</p>
-                    <div className={s.grid} style={{ gridTemplateColumns: 'repeat(4, 1fr)' }}>
+                    <div className={`${s.grid} ${s.grid4}`}>
                         {STEPS.map((step, i) => (
                             <div key={i} className={`${s.card} reveal`} style={{ textAlign: 'center' }}>
                                 <div style={{

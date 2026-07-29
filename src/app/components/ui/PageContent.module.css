@@ -20,6 +20,10 @@
     grid-template-columns: repeat(2, 1fr);
 }
 
+.grid4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
 /* Cards shared style */
 .card {
     background: var(--white);
@@ -299,9 +303,19 @@
     margin-bottom: 4px;
 }
 
+@media (max-width: 1024px) {
+    .grid4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 @media (max-width: 768px) {
     .grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid2 {
+        grid-template-columns: 1fr;
     }
 
     .split {
@@ -311,7 +325,7 @@
 }
 
 @media (max-width: 640px) {
-    .grid {
+    .grid, .grid4 {
         grid-template-columns: 1fr;
     }
 }
